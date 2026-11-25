@@ -1,0 +1,1 @@
+Aset ilustratif diambil dari gambar mockup yang dibuat dengan AI, bukan foto dokumentasi terverifikasi. hero.jpg adalah salinan bromo.jpg tanpa teks. Gunakan alt text pada gambar. Jalur HTML: images/nama-file.jpg; jalur CSS: ../images/hero.jpg.

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Indonesia | Wisata Nusantara</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 1. NAVBAR (disediakan) -->
+    <header class="header" id="beranda">
+        <nav class="navbar" aria-label="Navigasi utama">
+            <a class="logo" href="#beranda">Explore Indonesia</a>
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION (disediakan) -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Jelajahi Keindahan Indonesia</h1>
+                <p>Temukan destinasi wisata impian dan nikmati keindahan Nusantara.</p>
+                <a href="#destinasi" class="btn btn-explore">Jelajahi Sekarang</a>
+            </div>
+        </section>
+
+        <!-- 3. PENCARIAN (disediakan; belum perlu berfungsi) -->
+        <section class="search-section" aria-label="Pencarian destinasi">
+            <form class="search-form" id="search-form">
+                <label for="keyword">Cari destinasi wisata</label>
+                <input type="search" id="keyword" name="keyword" placeholder="Masukkan nama destinasi...">
+                <button type="button" class="btn btn-search">Cari</button>
+            </form>
+        </section>
+
+        <!-- 4. KATEGORI WISATA (lengkapi sendiri) -->
+        <section class="categories" id="kategori">
+            <h2>Kategori Wisata</h2>
+            <div class="category-grid">
+                <article class="category-card">
+                    <span class="category-icon">🌊</span>
+                    <h3>Pantai</h3>
+                    <p>Nikmati pasir putih dan pesona laut Indonesia.</p>
+                </article>
+                
+                <article class="category-card">
+                    <span class="category-icon">⛰️</span>
+                    <h3>Pegunungan</h3>
+                    <p>Temukan udara sejuk dan pemandangan indah di atas gunung.</p>
+                </article>
+
+                <article class="category-card">
+                    <span class="category-icon">🏛️</span>
+                    <h3>Budaya</h3>
+                    <p>Jelajahi tradisi dari indonesia.</p>
+                </article>
+
+                <article class="category-card">
+                    <span class="category-icon">🌿</span>
+                    <h3>Wisata Alam</h3>
+                    <p>Rasakan keindahan alam yang masih asri.</p>
+                </article>
+
+            </div>
+            
+        </section>
+
+        <!-- 5. DESTINASI POPULER (lengkapi sendiri) -->
+        <section class="destinations" id="destinasi">
+            <h2>Destinasi Populer</h2>
+                        <div class="destination-grid">
+                <article class="destination-card">
+                    <img src="images/raja-ampat.jpg" alt="Pulau-pulau dan laut Raja Ampat">
+                    <div class="destination-info">
+                        <span class="destination-category">Wisata Alam</span>
+                        <h3>Raja Ampat</h3>
+                        <p class="destination-location">Papua Barat Daya</p>
+                        <p class="destination-price">Tiket: Rp500.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="images/bromo.jpg" alt="Pemandangan Gunung Bromo">
+                    <div class="destination-info">
+                        <span class="destination-category">Pegunungan</span>
+                        <h3>Gunung Bromo</h3>
+                        <p class="destination-location">Jawa Timur</p>
+                        <p class="destination-price">Tiket: Rp50.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="images/borobudur.jpg" alt="Candi Borobudur">
+                    <div class="destination-info">
+                        <span class="destination-category">Budaya</span>
+                        <h3>Candi Borobudur</h3>
+                        <p class="destination-location">Magelang, Jawa Tengah</p>
+                        <p class="destination-price">Tiket: Rp50.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="images/labuan-bajo.jpg" alt="Pemandangan laut Labuan Bajo">
+                    <div class="destination-info">
+                        <span class="destination-category">Wisata Alam</span>
+                        <h3>Labuan Bajo</h3>
+                        <p class="destination-location">Nusa Tenggara Timur</p>
+                        <p class="destination-price">Tiket: Rp100.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="images/kawah-putih.jpg" alt="Pemandangan Danau Toba">
+                    <div class="destination-info">
+                        <span class="destination-category">Wisata Alam</span>
+                        <h3>Kawah Putih</h3>
+                        <p class="destination-location">jawa Barat</p>
+                        <p class="destination-price">Tiket: Rp20.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="images/pantai-kuta.jpg" alt="Pantai di Nusa Penida">
+                    <div class="destination-info">
+                        <span class="destination-category">Pantai</span>
+                        <h3>Pantai Kuta</h3>
+                        <p class="destination-location">Bali</p>
+                        <p class="destination-price">Tiket: Rp25.000</p>
+                        <button type="button" class="btn-detail">Lihat Detail</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 6. TENTANG KAMI (lengkapi sendiri) -->
+        <section class="about" id="tentang">
+            <div class="about-container">
+                <div class="about-content">
+                    <p class="about-eyebrow">Cerita Kami</p>
+                    <h2>Mengenal Keindahan Nusantara</h2>
+                    <p>
+                        Explore Indonesia membantu kamu menemukan inspirasi wisata,
+                        mulai dari pantai dan pegunungan hingga budaya yang kaya.
+                    </p>
+                    <p>
+                        Temukan ide perjalanan dan kenali lebih dekat destinasi
+                        menarik di berbagai penjuru Indonesia.
+                    </p>
+                    <a href="#destinasi" class="about-link">Lihat Destinasi</a>
+                </div>
+
+                <div class="about-highlight">
+                    <h3>Jelajahi Indonesia</h3>
+                    <ul>
+                        <li>Pantai dan pulau yang menawan</li>
+                        <li>Pegunungan dengan pemandangan indah</li>
+                        <li>Budaya dan tradisi Nusantara</li>
+                        <li>Wisata alam yang beragam</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. FOOTER (lengkapi sendiri) -->
+    <footer class="footer" id="kontak">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a class="footer-logo" href="#beranda">Explore Indonesia</a>
+                <p>Temukan inspirasi perjalanan dan keindahan Nusantara.</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Kontak</h3>
+                <p>Email: explore@example.com</p>
+                <p>Telepon: 08xx-xxxx-xxxx</p>
+            </div>
+
+            <div class="footer-student">
+                <h3>Dibuat oleh</h3>
+                <p>Nama: Nama Kamu</p>
+                <p>NIM: NIM Kamu</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Explore Indonesia</p>
+        </div>
+    </footer>
+</body>
+</html>

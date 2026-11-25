@@ -1,0 +1,10 @@
+LATIHAN 1 – EXPLORE INDONESIA
+1. Baca Soal_Praktikum.docx.
+2. Lihat referensi/Target_UI.png.
+3. Lengkapi TODO pada index.html.
+4. Tulis CSS pada css/style.css.
+5. Gunakan aset dalam images/.
+6. Buka index.html di browser untuk mengecek hasil.
+7. Kumpulkan sesuai ketentuan soal.
+
+Catatan: gambar adalah ilustrasi AI dari mockup, bukan foto dokumentasi. Lokasi Raja Ampat pada soal menggunakan Papua Barat Daya, sementara mockup masih menuliskan Papua Barat. Ikuti data soal.
